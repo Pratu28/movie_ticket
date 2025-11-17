@@ -7,8 +7,11 @@ from typing import List, Dict
 from dotenv import load_dotenv
 load_dotenv()
 
-TMDB_API_KEY = "6391415fc15934ab1bd4304bf9249d85"  # required
-GOOGLE_API_KEY = os.environ.get("***REMOVED***proj-10cAmJa8sc_9FPy6h3VRObBSXHaDXMZIMWAAtXE22tDfDwp15Avy6-yxkjhi7MwlJ1Ux4uUdrKT3BlbkFJKN_uOte2-NDGL1vjo60zk4GmBNId9NsUDkpNXGIFkm5MyWk0yVtFl3-zRbKHRI6__vcXKzhWUA")  # optional
+# TMDB_API_KEY = "6391415fc15934ab1bd4304bf9249d85"  # required
+# GOOGLE_API_KEY = os.environ.get("***REMOVED***proj-10cAmJa8sc_9FPy6h3VRObBSXHaDXMZIMWAAtXE22tDfDwp15Avy6-yxkjhi7MwlJ1Ux4uUdrKT3BlbkFJKN_uOte2-NDGL1vjo60zk4GmBNId9NsUDkpNXGIFkm5MyWk0yVtFl3-zRbKHRI6__vcXKzhWUA")  # optional
+
+TMDB_API_KEY = os.getenv("TMDB_API_KEY_CUSTOM")
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY_CUSTOM") 
 
 # Defaults
 REGION = "IN"           # TMDb region code (India)

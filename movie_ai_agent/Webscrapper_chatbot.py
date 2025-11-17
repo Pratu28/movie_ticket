@@ -15,11 +15,17 @@ from langchain_core.messages import AIMessage
 # ENVIRONMENT
 # ----------------------------------------------------------
 load_dotenv()
-TMDB_API_KEY = os.getenv("6391415fc15934ab1bd4304bf9249d85", "6391415fc15934ab1bd4304bf9249d85")
-GOOGLE_API_KEY = os.getenv("***REMOVED***proj-10cAmJa8sc_9FPy6h3VRObBSXHaDXMZIMWAAtXE22tDfDwp15Avy6-yxkjhi7MwlJ1Ux4uUdrKT3BlbkFJKN_uOte2-NDGL1vjo60zk4GmBNId9NsUDkpNXGIFkm5MyWk0yVtFl3-zRbKHRI6__vcXKzhWUA")
-REGION = "IN"
-LANGUAGE = "en-US"
-REQUEST_TIMEOUT = 10
+# TMDB_API_KEY = os.getenv("6391415fc15934ab1bd4304bf9249d85", "6391415fc15934ab1bd4304bf9249d85")
+# GOOGLE_API_KEY = os.getenv("***REMOVED***proj-10cAmJa8sc_9FPy6h3VRObBSXHaDXMZIMWAAtXE22tDfDwp15Avy6-yxkjhi7MwlJ1Ux4uUdrKT3BlbkFJKN_uOte2-NDGL1vjo60zk4GmBNId9NsUDkpNXGIFkm5MyWk0yVtFl3-zRbKHRI6__vcXKzhWUA")
+# REGION = "IN"
+# LANGUAGE = "en-US"
+# REQUEST_TIMEOUT = 10
+
+TMDB_API_KEY = os.getenv("TMDB_API_KEY_CUSTOM")
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY_CUSTOM")
+REGION = os.getenv("REGION", "IN")
+LANGUAGE = os.getenv("LANGUAGE", "en-US")
+REQUEST_TIMEOUT = int(os.getenv("REQUEST_TIMEOUT", 10))
 
 # ----------------------------------------------------------
 # TMDB HELPER FUNCTIONS
